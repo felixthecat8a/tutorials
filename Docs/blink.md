@@ -18,12 +18,17 @@ This lesson will also demonstrate how to properly wire an LED and understand the
 <!-- Introduce New Electronic Components -->
 ### LED Basics
 
-An LED (Light Emitting Diode) is a component that emits light when current flows through it in the correct direction.
+An ***LED*** (*Light Emitting Diode*) is a component that emits light when current flows through it in the correct direction.
 
 - Anode (positive): longer leg, connects toward the power/output pin
 - Cathode (negative): shorter leg, connects to ground (GND)
 
 If connected incorrectly, the LED will not light.
+
+A ***resistor*** is required to limit the amount of current flowing through the LED. Without a resistor, too much current can flow and permanently damage the LED (and possibly the Arduino pin).
+A 220 &Omega; (ohm) resistor is commonly used in this type of circuit.
+Resistors do not have polarity, so they can be placed in either direction.
+The resistor can be placed on either the anode or cathode side of the LED.
 
 ---
 <!-- Tinkercad Simulation -->
@@ -36,7 +41,7 @@ Create a new Tinkercad Circuits workspace.
 Drag and drop the following components from the menu into the workspace:
 * Arduino UNO R3 Board
 * Breadboard
-* 220 ohm Resistor
+* 220 &Omega; Resistor
 * LED (any color)
 * Wires (black, red & other colors)
 
@@ -51,14 +56,16 @@ Write or edit your Arduino code.
 2. Change the mode from *Blocks* to *Text* (or *Blocks + Text* if needed).
 
 ```cpp
+int ledPin = 9; // LED pin
+
 void setup() { 
-    pinMode(13, OUTPUT); 
+    pinMode(ledPin, OUTPUT); 
 } 
 
 void loop() { 
-    digitalWrite(13, HIGH); 
+    digitalWrite(ledPin, HIGH); 
     delay(1000); 
-    digitalWrite(13, LOW); 
+    digitalWrite(ledPin, LOW); 
     delay(1000); 
 }
 ```
@@ -76,17 +83,21 @@ Make observations on what the circuit is doing.
 <!-- Build -->
 ## Arduino Circuit Build
 
-Build the circuit as shown in the diagram. 
-For safety and as good practices, use black for connections to Ground (GND) and red for connection the Vcc or 5V.
-<!-- link to two-LED circuit image -->
-![Arduino LED Circuit](screenshots/TwoLEDs.png)
+Build the circuit as shown in the diagram.
+
+### Safety & Best Practices
+* Use **black** wires for Ground (GND)
+* Use **red** wires for 5V (Vcc)
 
 ### Materials
 * Arduino UNO R3 Board
 * Breadboard
-* 220 ohm Resistor x 2
+* 220 &Omega; Resistor x 2
 * LED (any color) x 2
 * Wires (black, red & other colors)
+
+<!-- link to two-LED circuit image -->
+![Arduino LED Circuit](screenshots/TwoLEDs.png)
 
 ## Program
 Open a new Arduino Sketch in the Arduino IDE.
@@ -96,17 +107,20 @@ Open a new Arduino Sketch in the Arduino IDE.
 
 A new blank program will open where you can write your code.
 ```cpp
+int ledPin1 = 8;
+int ledPin2 = 9;
+
 void setup() { 
-    pinMode(12, OUTPUT); 
-    pinMode(13, OUTPUT); 
+    pinMode(ledPin1, OUTPUT); 
+    pinMode(ledPin2, OUTPUT); 
 } 
 void loop() { 
-    digitalWrite(12, HIGH); 
-    digitalWrite(13, LOW); 
+    digitalWrite(ledPin1, HIGH); 
+    digitalWrite(ledPin2, LOW); 
     delay(500); 
     
-    digitalWrite(12, LOW); 
-    digitalWrite(13, HIGH); 
+    digitalWrite(ledPin1, LOW); 
+    digitalWrite(ledPin2, HIGH); 
     delay(500); 
 }
 ```
@@ -115,7 +129,7 @@ Upload the program to the Arduino board.
 1. Connect your Arduino board to your computer using a USB cable.
 2. Select the correct board under **Tools &rarr; Board**.
 3. Select the correct port under **Tools &rarr; Port**.
-4. Click the Verify button (&#x2714;) to compile your code.
+4. Click the Verify button (&#x2713;) to compile your code.
 5. Click the Upload button (&rarr;) to send the code to the Arduino.
 
 Observe the LEDs on your physical circuit.
