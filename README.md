@@ -3,7 +3,7 @@
 ## Beginner Level Projects
 
 ### Digital Outputs: blink.ino
-
+Turn an LED on and off using basic Arduino code.  
 &#x1F4D7; [View Lesson](Docs/blink.md)
 
 ### PWM Outputs: fade.ino
@@ -14,9 +14,26 @@
 
 &#x1F4D8; [View Lesson](Docs/button.md)
 
+### Multiple PWM Outputs: rgb.ino
+
+&#x1F4D5; [View Lesson](Docs/rgb.md)
+
+### Analog Inputs: photoresistor.ino
+
+&#x1F4D3; [View Lesson](Docs/photoresistor.md)
+
 ---
 
-## Next Level Projects
+## Intermediate Level Projects
+
+### Arduino Libraries: neopixel.ino
+
+&#x1F4D7; [View Lesson](Docs/neopixel.md)
+
+
+---
+
+## Advanced Projects
 
 ### LED Toggle with Johnny-Five (Node.js)
 Use Node.js with the Johnny-Five framework to toggle the LED with a physical button.  

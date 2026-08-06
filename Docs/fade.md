@@ -84,9 +84,9 @@ void loop() {
 ```
 <!-- Run simulation in tinkercad -->
 1. Click **Start Simulation** at the top of the workspace to run the code.
-2. Observe the circuit operate and make adjustments to the code to get the desired output.
-    - Debug: If the code has errors, make the proper corrections. 
-3. Click **Stop Simulation** when finished.
+2. Debug: If the code has errors, make the proper corrections. 
+3. Observe the circuit operate and make adjustments to the code to get the desired outcome.
+4. Click **Stop Simulation** when finished.
 
 Make observations on what the circuit is doing.
 1. Describe the behavior of the LED while the code is running.
