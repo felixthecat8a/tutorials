@@ -9,7 +9,8 @@ This lesson will also demonstrate how to properly wire an LED and understand the
 <!-- Arduino Programming Terms -->
 ### Arduino Programming Terms
 - `pinMode(pin, mode)`
-    - Configures a pin to behave as either an input or output. In this lesson, `OUTPUT` is used so the Arduino can control an LED.
+    - Configures a pin to behave as either an input or output. 
+    - In this lesson, `OUTPUT` is used so the Arduino can control an LED.
 - `digitalWrite(pin, value)`
     - Sets a digital pin to `HIGH` (on, 5V) or `LOW` (off, 0V).
 - `delay(ms)`
@@ -40,7 +41,7 @@ Create a new Tinkercad Circuits workspace.
 
 Drag and drop the following components from the menu into the workspace:
 * Arduino UNO R3 Board
-* Breadboard
+* Breadboard (any size)
 * 220 &Omega; Resistor
 * LED (any color)
 * Wires (black, red & other colors)
