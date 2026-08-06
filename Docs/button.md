@@ -7,6 +7,13 @@ Use a pushbutton to control an LED.
 This lesson will demonstrate how to use a digital input (pushbutton) to control an LED.
 In simulation, the LED will turn on only while the button is pressed.
 In the physical build, the program will be extended to toggle the LED on and off with each press.
+<!-- Programming Notes -->
+### Programming Concepts
+Conditional statements allow a program to make decisions based on input.
+
+- `if` - runs when a condition is true
+- `else if` - checks another condition if the first is false
+- `else` - runs if none of the above conditions are true
 <!-- Arduino Programming Terms -->
 ### Arduino Programming Terms
 - `pinMode(pin, mode)`

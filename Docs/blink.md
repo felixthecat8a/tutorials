@@ -6,6 +6,20 @@ Turn an LED on and off by writing code that sends signals from a digital pin.
 <!-- Objective Description -->
 This lesson will demonstrate how to control a digital output using an Arduino.
 This lesson will also demonstrate how to properly wire an LED and understand the importance of polarity in simple circuits.
+<!-- Programming Notes -->
+### Programming Concepts
+Arduino `.ino` files are based on ***C++***, which is why the syntax and structure look similar to other programming languages.
+
+Every Arduino program has two main functions:
+
+- `setup()`
+    - Runs once when the program starts
+    - Used to configure pins and initialize settings
+- `loop()`
+    - Runs continuously after `setup()`
+    - Contains the main behavior of the program
+
+This structure allows the Arduino to repeat actions over and over without stopping.
 <!-- Arduino Programming Terms -->
 ### Arduino Programming Terms
 - `pinMode(pin, mode)`
@@ -15,7 +29,6 @@ This lesson will also demonstrate how to properly wire an LED and understand the
     - Sets a digital pin to `HIGH` (on, 5V) or `LOW` (off, 0V).
 - `delay(ms)`
     - Pauses the program for the amount of time (in milliseconds) specified as parameter.
-
 <!-- Introduce New Electronic Components -->
 ### LED Basics
 

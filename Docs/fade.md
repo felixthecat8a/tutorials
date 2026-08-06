@@ -6,6 +6,10 @@ Fade an LED by controlling its brightness using a PWM-enabled digital pin.
 <!-- Objective Description -->
 This lesson will demonstrate how to control the brightness of an LED using Pulse Width Modulation (PWM) with an Arduino.
 This lesson will also demonstrate how to gradually change output values to create smooth transitions.
+<!-- Programming Notes -->
+### Programming Concepts
+Programs can make decisions using conditional statements.
+- `if` statements allow code to run only when a condition is true
 <!-- Arduino Programming Terms -->
 ### Arduino Programming Terms
 - `pinMode(pin, mode)`
@@ -15,7 +19,7 @@ This lesson will also demonstrate how to gradually change output values to creat
     - The value ranges from 0 (always off) to 255 (always on).
 - `delay(ms)`
     - Pauses the program for the amount of time (in milliseconds) specified as parameter.
-    
+
 <!-- Introduce New Electronic Components -->
 ### PWM Basics
 
