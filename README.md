@@ -1,15 +1,27 @@
-## &#x1F4DA; Tutorials
+# &#x1F4DA; Arduino Tutorials
 
-This repository contains interactive tutorials for controlling an Arduino LED using different technologies:
+## Beginner Level Projects
 
-### 1. LED Toggle with Arduino Sketch
-Basic LED toggle using a pushbutton and Arduino code.  
-&#x1F4D8; [View Tutorial](LED/led-toggle-arduino.md)
+### Digital Outputs: blink.ino
 
-### 2. LED Toggle with Johnny-Five (Node.js)
+&#x1F4D7; [View Lesson](Docs/blink.md)
+
+### PWM Outputs: fade.ino
+
+&#x1F4D9; [View Lesson](Docs/fade.md)
+
+### Digital Inputs: button.ino
+
+&#x1F4D8; [View Lesson](Docs/button.md)
+
+---
+
+## Next Level Projects
+
+### LED Toggle with Johnny-Five (Node.js)
 Use Node.js with the Johnny-Five framework to toggle the LED with a physical button.  
-&#x1F4D7; [View Tutorial](LED/led-toggle-johnnyfive.md)
+&#x1F4D7; [View Tutorial](Projects/led-toggle-johnnyfive.md)
 
-### 3. Web-Controlled LED with Socket.IO
+### Web-Controlled LED with Socket.IO
 Control the LED from a browser using Express, Socket.IO, and Johnny-Five.  
-&#x1F4D9; [View Tutorial](LED/led-toggle-socketio.md)
+&#x1F4D9; [View Tutorial](Projects/led-toggle-socketio.md)

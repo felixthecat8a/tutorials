@@ -8,10 +8,14 @@ This lesson will demonstrate how to control the brightness of an LED using Pulse
 This lesson will also demonstrate how to gradually change output values to create smooth transitions.
 <!-- Arduino Programming Terms -->
 ### Arduino Programming Terms
+- `pinMode(pin, mode)`
+    - Configures a pin to behave as either an input or output. 
 - `analogWrite(pin, value)`
     - Sends a PWM signal to a pin to simulate an analog output.
     - The value ranges from 0 (always off) to 255 (always on).
-
+- `delay(ms)`
+    - Pauses the program for the amount of time (in milliseconds) specified as parameter.
+    
 <!-- Introduce New Electronic Components -->
 ### PWM Basics
 
@@ -36,8 +40,8 @@ Create a new Tinkercad Circuits workspace.
 Drag and drop the following components from the menu into the workspace:
 * Arduino UNO R3 Board
 * Breadboard (any size)
-* 220 &Omega; Resistor
 * LED (any color)
+* 220 &Omega; Resistor
 * Wires (black, red & other colors)
 
 Build the circuit in the Tinkercad workspace as shown.
@@ -81,6 +85,7 @@ void loop() {
 3. Click **Stop Simulation** when finished.
 
 Make observations on what the circuit is doing.
+1. Describe the behavior of the LED while the code is running.
 
 ---
 <!-- Arduino Build Challenge -->
@@ -102,8 +107,8 @@ Build the circuit as shown in the diagram.
 ### Materials
 * Arduino UNO R3 Board
 * Breadboard
-* 220 &Omega; Resistor
 * LED (any color)
+* 220 &Omega; Resistor
 * Wires (black, red & other colors)
 
 <!-- link to LED circuit image -->

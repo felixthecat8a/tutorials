@@ -42,8 +42,8 @@ Create a new Tinkercad Circuits workspace.
 Drag and drop the following components from the menu into the workspace:
 * Arduino UNO R3 Board
 * Breadboard (any size)
-* 220 &Omega; Resistor
 * LED (any color)
+* 220 &Omega; Resistor
 * Wires (black, red & other colors)
 
 Build the circuit in the Tinkercad workspace as shown.
@@ -65,7 +65,8 @@ void setup() {
 
 void loop() { 
     digitalWrite(ledPin, HIGH); 
-    delay(1000); 
+    delay(1000);
+    
     digitalWrite(ledPin, LOW); 
     delay(1000); 
 }
@@ -77,6 +78,7 @@ void loop() {
 3. Click **Stop Simulation** when finished.
 
 Make observations on what the circuit is doing.
+1. Describe the behavior of the LED while the code is running.
 
 ---
 <!-- Arduino Build Challenge -->
@@ -93,8 +95,8 @@ Build the circuit as shown in the diagram.
 ### Materials
 * Arduino UNO R3 Board
 * Breadboard
-* 220 &Omega; Resistor x 2
 * LED (any color) x 2
+* 220 &Omega; Resistor x 2
 * Wires (black, red & other colors)
 
 <!-- link to two-LED circuit image -->
