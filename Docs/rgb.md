@@ -185,7 +185,7 @@ int buttonState = 0;
 int lastButtonState = 0;
 int colorIndex = 0;
 
-#define COMMON_ANODE false 
+#define COMMON_ANODE false // true if Connom Anode
 
 void setup() {
     pinMode(buttonPin, INPUT);

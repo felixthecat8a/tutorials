@@ -20,7 +20,7 @@ Turn an LED on and off using basic Arduino code.
 
 ### Analog Inputs: photoresistor.ino
 
-&#x1F4D3; [View Lesson](Docs/photoresistor.md)
+&#x1F4D3; [View Lesson](Docs/ldr.md)
 
 ---
 
