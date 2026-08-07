@@ -81,7 +81,7 @@ If using a common anode LED, PWM values must be inverted:
 <!-- Open new project in tinkercad -->
 Create a new Tinkercad Circuits workspace.
 1. Go to the Tinkercad Dashboard, click on *Create* and select *Circuits*.
-2. Click on the randomly generated name on the top-right side of the workspace and change the name to **Blink - [Your Name]**.
+2. Click on the randomly generated name on the top-right side of the workspace and change the name to **RGB LED - [Your Name]**.
 
 Drag and drop the following components from the menu into the workspace:
 * Arduino UNO R3 Board
@@ -176,6 +176,8 @@ Open a new Arduino Sketch in the Arduino IDE.
 
 A new blank program will open where you can write your code.
 ```cpp
+#define COMMON_ANODE false // true if Connom Anode
+
 int redPin = 11;
 int greenPin = 10;
 int bluePin = 9;
@@ -184,8 +186,6 @@ int buttonPin = 2;
 int buttonState = 0;
 int lastButtonState = 0;
 int colorIndex = 0;
-
-#define COMMON_ANODE false // true if Connom Anode
 
 void setup() {
     pinMode(buttonPin, INPUT);

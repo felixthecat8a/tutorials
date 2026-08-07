@@ -47,7 +47,7 @@ It is commonly used to detect brightness levels.
 
 A *photoresistor* is used with a *resistor* to create a voltage divider.
 This converts changing resistance into a readable voltage
-The Arduino reads this voltage as an analog value
+The Arduino reads this voltage as an analog value. 
 A typical resistor value is 10k ohms.
 
 ---
@@ -56,7 +56,7 @@ A typical resistor value is 10k ohms.
 <!-- Open new project in tinkercad -->
 Create a new Tinkercad Circuits workspace.
 1. Go to the Tinkercad Dashboard, click on *Create* and select *Circuits*.
-2. Click on the randomly generated name on the top-right side of the workspace and change the name to **Project - [Your Name]**.
+2. Click on the randomly generated name on the top-right side of the workspace and change the name to **Light Sensor - [Your Name]**.
 
 Drag and drop the following components from the menu into the workspace:
 * Arduino UNO R3 Board
@@ -67,7 +67,7 @@ Drag and drop the following components from the menu into the workspace:
 
 Build the circuit in the Tinkercad workspace as shown.
 <!-- link to circuit image -->
-![Arduino Circuit](screenshots/ldr.png)
+![Arduino Circuit](screenshots/LDR.png)
 
 ## Program & Run
 Write or edit your Arduino code.
@@ -76,12 +76,18 @@ Write or edit your Arduino code.
 2. Change the mode from *Blocks* to *Text* (or *Blocks + Text* if needed).
 
 ```cpp
-void setup() { 
-    // setup code
-} 
+int sensorPin = A0;
+
+int lightValue = 0;
+
+void setup() {
+    Serial.begin(9600);
+}
 
 void loop() {
-    // loop code
+    lightValue = analogRead(sensorPin);
+    Serial.println(lightValue);
+    delay(500);
 }
 ```
 <!-- Run simulation in tinkercad -->
@@ -92,6 +98,7 @@ void loop() {
 
 Make observations on what the circuit is doing.
 1. Describe the behavior of the circuit while the code is running.
+2. Describe the values that were observed when the photoresistor was left alone and when the photoresistor was covered.
 
 ---
 <!-- Arduino Build Challenge -->
@@ -108,7 +115,10 @@ Build the circuit as shown in the diagram.
 ### Materials
 * Arduino UNO R3 Board
 * Breadboard
-* Electronic Components
+* Photoresistor
+* 10k &Omega; Resistor
+* LED (any color)
+* 220 &Omega; Resistor
 * Wires (black, red & other colors)
 
 <!-- link to circuit image -->
