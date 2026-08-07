@@ -4,7 +4,7 @@
 <!-- Objective Goal -->
 Control an RGB LED to display different colors.
 <!-- Objective Description -->
-This lesson will demonstrate how to use Pulse Width Modulation (PWM) to control the color of an RGB LED.
+This lesson will also demonstrate how to use Pulse Width Modulation (PWM) to control the color of an RGB LED.
 In simulation, the LED will cycle through different colors automatically.
 In the physical build, a button will be used to change colors.
 <!-- Programming Notes -->

@@ -2,25 +2,23 @@
 
 ## Beginner Input/Output Projects
 
-### Digital Outputs
-Turn an LED on and off using basic Arduino code.  
-&#x1F4D7; [View Lesson](Docs/blink.md)
+### &#x1F4D7; [Digital Outputs](Docs/blink.md)
+Turn an LED on and off using basic Arduino code.
 
-### PWM Outputs
+### &#x1F4D9; [PWM Outputs](Docs/fade.md)
 Control the brightness of an LED using a PWM-enabled digital pin.
-&#x1F4D9; [View Lesson](Docs/fade.md)
+
+
+
 
 ### Digital Inputs: button.ino
 
 &#x1F4D8; [View Lesson](Docs/button.md)
 
-### Multiple PWM Outputs: rgb.ino
-
-&#x1F4D5; [View Lesson](Docs/rgb.md)
 
 ### Analog Inputs: photoresistor.ino
 
-~~&#x1F4D3; [View Lesson](Docs/ldr.md)~~
+~~&#x1F4D5; [View Lesson](Docs/ldr.md)~~
 
 ---
 

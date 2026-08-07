@@ -6,21 +6,8 @@ Turn an LED on and off by writing code that sends signals from a digital pin.
 <!-- Objective Description -->
 This lesson will demonstrate how to control a digital output using an Arduino.
 This lesson will also demonstrate how to properly wire an LED and understand the importance of polarity in simple circuits.
-<!-- Programming Notes -->
-## Programming Concepts
-Arduino `.ino` files are based on ***C++***, which is why the syntax and structure look similar to other programming languages.
-
-#### Every Arduino program has two main functions:
-`setup()`
-- Runs once when the program starts
-- Used to configure pins and initialize settings
-
-`loop()`
-- Runs continuously after `setup()`
-- Contains the main behavior of the program
-
-This structure allows the Arduino to repeat actions over and over without stopping.
-
+<!-- Main Topic Description -->
+***Digital outputs*** are signals sent from a system that operate in discrete states, typically represented as HIGH or LOW (1 or 0).
 <!-- Arduino Programming Terms -->
 ### Arduino Programming Terms
 `pinMode(pin, mode)`
@@ -33,12 +20,12 @@ This structure allows the Arduino to repeat actions over and over without stoppi
 `delay(ms)`
 - Pauses the program for the amount of time (in milliseconds) specified as parameter.
 
+---
+<!-- Tinkercad Project Simulation -->
+# Tinkercad Project: Blink.ino
 <!-- Introduce New Electronic Components -->
-## Electronics Basics
-### LED Basics
-
+## LED Basics
 An ***LED*** (*Light Emitting Diode*) is a component that emits light when current flows through it in the correct direction.
-
 - Anode (positive): longer leg, connects toward the power/output pin
 - Cathode (negative): shorter leg, connects to ground (GND)
 
@@ -48,12 +35,20 @@ A ***resistor*** is required to limit the amount of current flowing through the 
 A 220 &Omega; (ohm) resistor is commonly used in this type of circuit.
 Resistors do not have polarity, so they can be placed in either direction.
 The resistor can be placed on either the anode or cathode side of the LED.
+<!-- Programming Notes -->
+## Programming Concepts
+#### Every Arduino program has two main functions:
+`setup()`
+- Runs once when the program starts
+- Used to configure pins and initialize settings
 
----
-<!-- Tinkercad Project Simulation -->
-# Tinkercad Project: Blink.ino
+`loop()`
+- Runs continuously after `setup()`
+- Contains the main behavior of the program
+
+This structure allows the Arduino to repeat actions over and over without stopping.
 <!-- Open new project in tinkercad -->
-Create a new Tinkercad Circuits workspace.
+### Create a new Tinkercad Circuits workspace.
 1. Go to the Tinkercad Dashboard, click on **Create** and select **Circuits**.
 2. Click on the randomly generated name on the top-right side of the workspace and change the name to **Blink - [Your Name]**.
 
@@ -67,9 +62,9 @@ Drag and drop the following components from the menu into the workspace:
 Build the circuit in the Tinkercad workspace as shown.
 <!-- link to circuit image -->
 ![Arduino LED Circuit](screenshots/OneLED.png)
-
+<!-- Program & Run -->
 ## Program & Run
-Write or edit your Arduino code.
+### Write or Edit your Arduino Code.
 <!-- How to open code window in tinkercad -->
 1. Click the Code button in the top-right corner.
 2. Change the mode from *Blocks* to *Text*.
@@ -90,11 +85,12 @@ void loop() {
 }
 ```
 <!-- Run simulation in tinkercad -->
+### Run the Simulation
 1. Click **Start Simulation** at the top of the workspace to run the code.
 2. Debug: If the code has errors, make the proper corrections. 
 3. Observe the circuit operate and make adjustments to the code to get the desired outcome.
 4. Click **Stop Simulation** when finished.
-
+<!-- Make Observations -->
 ### Make observations on what the circuit is doing.
 1. Describe the behavior of the LED while the code is running.
 2. How can you change the rate to which the LED is blinking?
@@ -102,6 +98,9 @@ void loop() {
 ---
 <!-- Arduino Circuit Project -->
 # Arduino Project: Flash.ino
+<!-- Programming Notes -->
+## Programming Concepts
+Arduino `.ino` files are based on ***C++***, which is why the syntax and structure look similar to other programming languages.
 <!-- Arduino Circuit Build -->
 ## Arduino Circuit Build
 <!-- Safety & Best Practices -->
@@ -116,11 +115,14 @@ void loop() {
 * 220 &Omega; Resistor x 2
 * Wires (black, red & other colors)
 
+### Build the circuit as shown.
 <!-- link to circuit image -->
 ![Arduino LED Circuit](screenshots/TwoLEDs.png)
 
+---
+
 ## Program
-Open a new Arduino Sketch in the Arduino IDE.
+### Open a new Arduino Sketch in the Arduino IDE.
 <!-- Open a new sketch in Arduino IDE -->
 1. Open the Arduino IDE on your computer.
 2. Click **File &rarr; New Sketch**.
@@ -145,7 +147,7 @@ void loop() {
 }
 ```
 <!-- Verify and Upload Arduino Code to Board -->
-Upload the program to the Arduino board.
+### Upload the program to the Arduino board.
 1. Connect your Arduino board to your computer using a USB cable.
 2. Select the correct board under **Tools &rarr; Board**.
 3. Select the correct port under **Tools &rarr; Port**.
