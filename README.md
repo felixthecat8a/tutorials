@@ -1,13 +1,13 @@
 # &#x1F4DA; Arduino Tutorials
 
-## Beginner Level Projects
+## Beginner Input/Output Projects
 
-### Digital Outputs: blink.ino
+### Digital Outputs
 Turn an LED on and off using basic Arduino code.  
 &#x1F4D7; [View Lesson](Docs/blink.md)
 
-### PWM Outputs: fade.ino
-
+### PWM Outputs
+Control the brightness of an LED using a PWM-enabled digital pin.
 &#x1F4D9; [View Lesson](Docs/fade.md)
 
 ### Digital Inputs: button.ino
@@ -20,7 +20,7 @@ Turn an LED on and off using basic Arduino code.
 
 ### Analog Inputs: photoresistor.ino
 
-&#x1F4D3; [View Lesson](Docs/ldr.md)
+~~&#x1F4D3; [View Lesson](Docs/ldr.md)~~
 
 ---
 
@@ -28,7 +28,7 @@ Turn an LED on and off using basic Arduino code.
 
 ### Arduino Libraries: neopixel.ino
 
-&#x1F4D7; [View Lesson](Docs/neopixel.md)
+~~&#x1F4D7; [View Lesson](Docs/neopixel.md)~~
 
 
 ---

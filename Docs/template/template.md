@@ -1,4 +1,4 @@
-# Main Topic: project.ino
+# Main Topic
 <!-- Objective -->
 ## Objective
 <!-- Objective Goal -->
@@ -6,23 +6,23 @@ Project mission statement
 <!-- Objective Description -->
 This lesson will demonstrate...
 <!-- Programming Notes -->
-### Programming Concepts
-Programming Concepts introdues in the lesson
+## Programming Concepts
+Programming concepts introduced in the lesson
 <!-- Arduino Programming Terms -->
 ### Arduino Programming Terms
-- `pinMode(pin, mode)`
-    - Configures a pin to behave as either an input or output. 
+`pinMode(pin, mode)`
+- Configures a pin to behave as either an input or output. 
 
 <!-- Introduce New Electronic Components -->
-### Components Basics
+## Electronics Basics
 Describe electronic components introduced in the lesson
 
 ---
-<!-- Tinkercad Simulation -->
-# Tinkercad Simulation
+<!-- Tinkercad Project Simulation -->
+# Tinkercad Project: Project.ino
 <!-- Open new project in tinkercad -->
 Create a new Tinkercad Circuits workspace.
-1. Go to the Tinkercad Dashboard, click on *Create* and select *Circuits*.
+1. Go to the Tinkercad Dashboard, click on **Create** and select **Circuits**.
 2. Click on the randomly generated name on the top-right side of the workspace and change the name to **Project - [Your Name]**.
 
 Drag and drop the following components from the menu into the workspace:
@@ -56,21 +56,19 @@ void loop() {
 3. Observe the circuit operate and make adjustments to the code to get the desired outcome.
 4. Click **Stop Simulation** when finished.
 
-Make observations on what the circuit is doing.
+### Make observations on what the circuit is doing.
 1. Describe the behavior of the circuit while the code is running.
 
 ---
-<!-- Arduino Build Challenge -->
-# Challenge: Build Challenge
-<!-- Build -->
+<!-- Arduino Circuit Project -->
+# Arduino Project: Project.ino
+<!-- Arduino Circuit Build -->
 ## Arduino Circuit Build
-
-Build the circuit as shown in the diagram.
-
+<!-- Safety & Best Practices -->
 ### Safety & Best Practices
 * Use **black** wires for Ground (GND)
 * Use **red** wires for 5V (Vcc)
-
+<!-- Materials -->
 ### Materials
 * Arduino UNO R3 Board
 * Breadboard

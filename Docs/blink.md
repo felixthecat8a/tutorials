@@ -1,4 +1,4 @@
-# Digital Outputs: blink.ino
+# Digital Outputs
 <!-- Objective -->
 ## Objective
 <!-- Objective Goal -->
@@ -7,29 +7,34 @@ Turn an LED on and off by writing code that sends signals from a digital pin.
 This lesson will demonstrate how to control a digital output using an Arduino.
 This lesson will also demonstrate how to properly wire an LED and understand the importance of polarity in simple circuits.
 <!-- Programming Notes -->
-### Programming Concepts
+## Programming Concepts
 Arduino `.ino` files are based on ***C++***, which is why the syntax and structure look similar to other programming languages.
 
-Every Arduino program has two main functions:
+#### Every Arduino program has two main functions:
+`setup()`
+- Runs once when the program starts
+- Used to configure pins and initialize settings
 
-- `setup()`
-    - Runs once when the program starts
-    - Used to configure pins and initialize settings
-- `loop()`
-    - Runs continuously after `setup()`
-    - Contains the main behavior of the program
+`loop()`
+- Runs continuously after `setup()`
+- Contains the main behavior of the program
 
 This structure allows the Arduino to repeat actions over and over without stopping.
+
 <!-- Arduino Programming Terms -->
 ### Arduino Programming Terms
-- `pinMode(pin, mode)`
-    - Configures a pin to behave as either an input or output. 
-    - In this lesson, `OUTPUT` is used so the Arduino can control an LED.
-- `digitalWrite(pin, value)`
-    - Sets a digital pin to `HIGH` (on, 5V) or `LOW` (off, 0V).
-- `delay(ms)`
-    - Pauses the program for the amount of time (in milliseconds) specified as parameter.
+`pinMode(pin, mode)`
+- Configures a pin to behave as either an input or output. 
+- In this lesson, `OUTPUT` is used so the Arduino can control an LED.
+
+`digitalWrite(pin, value)`
+- Sets a digital pin to `HIGH` (on, 5V) or `LOW` (off, 0V).
+
+`delay(ms)`
+- Pauses the program for the amount of time (in milliseconds) specified as parameter.
+
 <!-- Introduce New Electronic Components -->
+## Electronics Basics
 ### LED Basics
 
 An ***LED*** (*Light Emitting Diode*) is a component that emits light when current flows through it in the correct direction.
@@ -45,11 +50,11 @@ Resistors do not have polarity, so they can be placed in either direction.
 The resistor can be placed on either the anode or cathode side of the LED.
 
 ---
-<!-- Tinkercad Simulation -->
-# Tinkercad Simulation
+<!-- Tinkercad Project Simulation -->
+# Tinkercad Project: Blink.ino
 <!-- Open new project in tinkercad -->
 Create a new Tinkercad Circuits workspace.
-1. Go to the Tinkercad Dashboard, click on *Create* and select *Circuits*.
+1. Go to the Tinkercad Dashboard, click on **Create** and select **Circuits**.
 2. Click on the randomly generated name on the top-right side of the workspace and change the name to **Blink - [Your Name]**.
 
 Drag and drop the following components from the menu into the workspace:
@@ -60,14 +65,14 @@ Drag and drop the following components from the menu into the workspace:
 * Wires (black, red & other colors)
 
 Build the circuit in the Tinkercad workspace as shown.
-<!-- link to LED circuit image -->
+<!-- link to circuit image -->
 ![Arduino LED Circuit](screenshots/OneLED.png)
 
 ## Program & Run
 Write or edit your Arduino code.
 <!-- How to open code window in tinkercad -->
 1. Click the Code button in the top-right corner.
-2. Change the mode from *Blocks* to *Text* (or *Blocks + Text* if needed).
+2. Change the mode from *Blocks* to *Text*.
 
 ```cpp
 int ledPin = 9; // LED pin
@@ -90,21 +95,20 @@ void loop() {
 3. Observe the circuit operate and make adjustments to the code to get the desired outcome.
 4. Click **Stop Simulation** when finished.
 
-Make observations on what the circuit is doing.
+### Make observations on what the circuit is doing.
 1. Describe the behavior of the LED while the code is running.
+2. How can you change the rate to which the LED is blinking?
 
 ---
-<!-- Arduino Build Challenge -->
-# Challenge: Two-LED Flasher
-<!-- Build -->
+<!-- Arduino Circuit Project -->
+# Arduino Project: Flash.ino
+<!-- Arduino Circuit Build -->
 ## Arduino Circuit Build
-
-Build the circuit as shown in the diagram.
-
+<!-- Safety & Best Practices -->
 ### Safety & Best Practices
 * Use **black** wires for Ground (GND)
 * Use **red** wires for 5V (Vcc)
-
+<!-- Materials -->
 ### Materials
 * Arduino UNO R3 Board
 * Breadboard
@@ -112,7 +116,7 @@ Build the circuit as shown in the diagram.
 * 220 &Omega; Resistor x 2
 * Wires (black, red & other colors)
 
-<!-- link to two-LED circuit image -->
+<!-- link to circuit image -->
 ![Arduino LED Circuit](screenshots/TwoLEDs.png)
 
 ## Program
@@ -148,4 +152,4 @@ Upload the program to the Arduino board.
 4. Click the Verify button (&#x2713;) to compile your code.
 5. Click the Upload button (&rarr;) to send the code to the Arduino.
 
-Observe the LEDs on your physical circuit.
+### Make observations on what the circuit is doing.
