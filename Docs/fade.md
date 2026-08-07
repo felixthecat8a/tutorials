@@ -5,7 +5,6 @@
 Fade an LED by controlling its brightness using a PWM-enabled digital pin.
 <!-- Objective Description -->
 This lesson will demonstrate how to control the brightness of an LED using Pulse Width Modulation (PWM) with an Arduino.
-This lesson will also demonstrate how to use Pulse Width Modulation to control the color of an RGB LED.
 <!-- Main Topic Description -->
 ***PWM*** (***Pulse Width Modulation***) is a technique used to simulate different voltage levels by rapidly turning a digital signal on and off.
 PWM values range from 0 to 255 because they are stored in an 8-bit number.
@@ -47,7 +46,7 @@ Drag and drop the following components from the menu into the workspace:
 * 220 &Omega; Resistor
 * Wires (black, red & other colors)
 
-Build the circuit in the Tinkercad workspace as shown.
+### Build the circuit in the Tinkercad workspace as shown.
 <!-- link to circuit image -->
 ![Arduino LED Circuit](screenshots/OneLED.png)
 <!-- Program & Run -->
@@ -146,7 +145,7 @@ The `setColor(r, g, b)` function allows you to easily set colors using RGB value
 ### Build the circuit as shown.
 <!-- link to circuit image -->
 ![Arduino Circuit](screenshots/RGB_LED_common_cathode.png)
-> Note: The diagram shows common cathode. If the RGB LED is common anode, use a red wire to connect the cathode to 5V.
+> Note: The diagram shows common cathode. If the RGB LED is common anode, use a red wire to connect the anode to 5V.
 
 ## Program
 ### Open a new Arduino Sketch in the Arduino IDE.
@@ -201,4 +200,4 @@ void loop() {
 4. Click the Verify button (&#x2713;) to compile your code.
 5. Click the Upload button (&rarr;) to send the code to the Arduino.
 
-### Observe the LEDs on your physical circuit.
+### Observe the RGB LED on your physical circuit.

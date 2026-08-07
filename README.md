@@ -8,35 +8,24 @@ Turn an LED on and off using basic Arduino code.
 ### &#x1F4D9; [PWM Outputs](Docs/fade.md)
 Control the brightness of an LED using a PWM-enabled digital pin.
 
+### &#x1F4D8; [Digital Inputs](Docs/button.md)
+Use a pushbutton to control an LED.
 
-
-
-### Digital Inputs: button.ino
-
-&#x1F4D8; [View Lesson](Docs/button.md)
-
-
-### Analog Inputs: photoresistor.ino
-
-~~&#x1F4D5; [View Lesson](Docs/ldr.md)~~
+~~### &#x1F4D5; [Analog Inputs](Docs/pot.md)~~
 
 ---
 
-## Intermediate Level Projects
+## Beginner Projects
 
-### Arduino Libraries: neopixel.ino
-
-~~&#x1F4D7; [View Lesson](Docs/neopixel.md)~~
-
+~~### &#x1F4D4; [Arduino Libraries](Docs/neopixel.md)~~
 
 ---
 
-## Advanced Projects
+## Intermediate Projects
 
-### LED Toggle with Johnny-Five (Node.js)
+### &#x1F4D7; [LED Toggle with Johnny-Five (Node.js)](Projects/led-toggle-johnnyfive.md)
 Use Node.js with the Johnny-Five framework to toggle the LED with a physical button.  
-&#x1F4D7; [View Tutorial](Projects/led-toggle-johnnyfive.md)
 
-### Web-Controlled LED with Socket.IO
+### &#x1F4D9; [Web-Controlled LED with Socket.IO](Projects/led-toggle-socketio.md)
 Control the LED from a browser using Express, Socket.IO, and Johnny-Five.  
-&#x1F4D9; [View Tutorial](Projects/led-toggle-socketio.md)
+

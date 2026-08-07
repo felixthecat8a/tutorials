@@ -32,7 +32,7 @@ Drag and drop the following components from the menu into the workspace:
 * Electronic Components
 * Wires (black, red & other colors)
 
-Build the circuit in the Tinkercad workspace as shown.
+### Build the circuit in the Tinkercad workspace as shown.
 <!-- link to circuit image -->
 ![Arduino Circuit](screenshots/CircuitImage.png)
 <!-- Program & Run -->

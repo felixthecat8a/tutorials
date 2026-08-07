@@ -59,7 +59,7 @@ Drag and drop the following components from the menu into the workspace:
 * 220 &Omega; Resistor
 * Wires (black, red & other colors)
 
-Build the circuit in the Tinkercad workspace as shown.
+### Build the circuit in the Tinkercad workspace as shown.
 <!-- link to circuit image -->
 ![Arduino LED Circuit](screenshots/OneLED.png)
 <!-- Program & Run -->
