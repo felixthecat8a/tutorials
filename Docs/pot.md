@@ -77,11 +77,11 @@ void loop() {
 4. Click **Stop Simulation** when finished.
 <!-- Make Observations -->
 ### Make observations on what the circuit is doing.
-1. Describe the behavior of the circuit while the code is running.
+1. Describe the values as the potentiometer knob is turned clockwise and counter-clockwise.
 
 ---
 <!-- Arduino Circuit Project -->
-# Arduino Project: LDR.ino
+# Arduino Project: NightLight.ino
 <!-- Introduce New Electronic Components (Optional) -->
 ## Photoresistor Basics
 A ***photoresistor*** (***light-dependent resistor***) changes its resistance based on light.
@@ -89,12 +89,6 @@ A ***photoresistor*** (***light-dependent resistor***) changes its resistance ba
 * Less light &rarr; higher resistance &rarr; lower reading
 
 It is commonly used to detect brightness levels.
-<!-- Programming Notes (Optional) -->
-## Programming Concepts
-Programming concepts introduced in the project
-
-
-
 <!-- Arduino Circuit Build -->
 ## Arduino Circuit Build
 <!-- Safety & Best Practices -->
@@ -105,12 +99,15 @@ Programming concepts introduced in the project
 ### Materials
 * Arduino UNO R3 Board
 * Breadboard
-* Electronic Components
+* LED (any color)
+* 220 &Omega; Resistor
+* Photoresistor
+* 10k &Omega; Resistor
 * Wires (black, red & other colors)
 
 ### Build the circuit as shown.
 <!-- link to circuit image -->
-![Arduino Circuit](screenshots/CircuitImage.png)
+![Arduino Circuit](screenshots/Photoresistor.png)
 
 ## Program
 ### Open a new Arduino Sketch in the Arduino IDE.

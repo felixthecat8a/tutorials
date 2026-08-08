@@ -11,7 +11,8 @@ Control the brightness of an LED using a PWM-enabled digital pin.
 ### &#x1F4D8; [Digital Inputs](Docs/button.md)
 Use a pushbutton to control an LED.
 
-~~### &#x1F4D5; [Analog Inputs](Docs/pot.md)~~
+### &#x1F4D5; [Analog Inputs](Docs/pot.md)
+Use an analog reading to automatically control an LED based on environmental conditions.
 
 ---
 
