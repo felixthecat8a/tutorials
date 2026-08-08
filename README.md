@@ -18,7 +18,7 @@ Use an analog reading to automatically control an LED based on environmental con
 
 ## Beginner Projects
 
-~~### &#x1F4D4; [Arduino Libraries](Docs/neopixel.md)~~
+~~### &#x1F4D4; [Addressable LEDs](Docs/neopixels.md)~~
 
 ---
 
