@@ -4,7 +4,7 @@
 <!-- Objective Goal -->
 Read light levels using a photoresistor and respond to changes.
 <!-- Objective Description -->
-This lesson will demonstrate how to read analog input values from a photoresistor.
+This lesson will demonstrate how to read analog input values.
 In simulation, the Serial Monitor will be used to observe changing light levels.
 In the physical build, the circuit will be used to create an automatic LED nightlight.
 <!-- Programming Notes -->

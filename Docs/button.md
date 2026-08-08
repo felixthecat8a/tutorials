@@ -115,7 +115,7 @@ void loop() {
 4. Click **Stop Simulation** when finished.
 <!-- Make Observations -->
 ### Make observations on what the circuit is doing.
-1. Describe the behavior of the LED while the code is running and the button is being pressed.
+1. Describe the behavior of the LED while the code is running and the button is pressed a couple of times.
 
 ---
 <!-- Arduino Circuit Project -->

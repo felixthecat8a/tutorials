@@ -1,3 +1,4 @@
+<!-- Lesson Template -->
 # Main Topic
 <!-- Objective -->
 ## Objective
