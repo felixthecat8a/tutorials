@@ -150,3 +150,6 @@ void loop(){
 5. Click the Upload button (&rarr;) to send the code to the Arduino.
 
 ### Observe the LEDs on your physical circuit.
+
+---
+[back](../README.md)

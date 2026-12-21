@@ -155,3 +155,6 @@ void loop() {
 5. Click the Upload button (&rarr;) to send the code to the Arduino.
 
 ### Make observations on what the circuit is doing.
+
+---
+[back](../README.md)
