@@ -14,11 +14,8 @@ Use a pushbutton to control an LED.
 ### &#x1F4D5; [Analog Inputs](Docs/pot.md)
 Use an analog reading to automatically control an LED based on environmental conditions.
 
----
-
-## Beginner Projects
-
 ~~### &#x1F4D4; [Addressable LEDs](Docs/neopixels.md)~~
+~~Control the colors of a NeoPixel LED strip.~~
 
 ---
 
